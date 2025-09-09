@@ -1,0 +1,5 @@
+{
+  "name": "Gas Unit Converter Android App",
+  "description": "A comprehensive tool to convert gas units for flow rate, pressure, and liquid-to-gas volume, now as an installable Progressive Web App (PWA) with offline support for Android.",
+  "requestFramePermissions": []
+}

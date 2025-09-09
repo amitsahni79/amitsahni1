@@ -1,0 +1,23 @@
+{
+  "name": "Absstem Gas Converter",
+  "short_name": "Gas Converter",
+  "description": "A comprehensive tool to convert gas units for flow rate, pressure, and liquid-to-gas volume.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#005EB8",
+  "icons": [
+    {
+      "src": "https://absstem.com/wp-content/uploads/2021/10/cropped-Absstem-favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://absstem.com/wp-content/uploads/2021/10/cropped-Absstem-favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
